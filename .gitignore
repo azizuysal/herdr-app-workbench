@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.env*
+*.pem
+*.key
+credentials.*
+mods/herdr-app-workbench/*.d.ts
+mods/herdr-app-workbench/jsconfig.json
